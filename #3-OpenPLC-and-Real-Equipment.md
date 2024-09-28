@@ -61,7 +61,7 @@ Power Line H2, the first sensor is activated (B1), while the second and third ar
 
 Power Line H3, All three sensors must be activated (B1, B2 and B3):
 
-![image](https://github.com/marialami/Workshop3-ACP/blob/f29b6aecbe7a62b84e9476cadf1718b9342af180/RL_H3.jpeg)
+![image](https://github.com/marialami/Workshop3-ACP/blob/166ba9123d2536cda056cf93b9606187c963be5c/RL_H3.jpeg)
 
 
 
