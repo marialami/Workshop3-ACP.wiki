@@ -44,6 +44,8 @@ Now we will show all the setup on Real Equipment, using a Arduino Uno, resistors
 
 Now we will show a tinkercad model of the setup to get a better idea:
 
+![image](https://github.com/marialami/Workshop3-ACP/blob/a5155bae8bfb5b1f29827e2973b462271f153aae/TINKERCAD.png)
+
 
 We will show the same results as show before for each power line, this time in Real Equipment:
 
